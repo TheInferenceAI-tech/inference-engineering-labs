@@ -1,0 +1,71 @@
+[
+  {
+    "name": "two_requests",
+    "args": [
+      [
+        {
+          "arrival_ms": 0,
+          "first_token_ms": 100,
+          "end_ms": 300,
+          "output_tokens": 3
+        },
+        {
+          "arrival_ms": 0,
+          "first_token_ms": 200,
+          "end_ms": 500,
+          "output_tokens": 4
+        }
+      ]
+    ],
+    "tolerance": 1e-08,
+    "expected": {
+      "ttft_p50_ms": 100,
+      "ttft_p95_ms": 200,
+      "mean_tpot_ms": 100,
+      "output_tokens_per_second": 14
+    }
+  },
+  {
+    "name": "one_token",
+    "args": [
+      [
+        {
+          "arrival_ms": 0,
+          "first_token_ms": 50,
+          "end_ms": 50,
+          "output_tokens": 1
+        }
+      ]
+    ],
+    "tolerance": 1e-08,
+    "expected": {
+      "ttft_p50_ms": 50,
+      "ttft_p95_ms": 50,
+      "mean_tpot_ms": null,
+      "output_tokens_per_second": 20
+    }
+  },
+  {
+    "name": "unordered",
+    "args": [
+      [
+        {
+          "arrival_ms": 100,
+          "first_token_ms": 50,
+          "end_ms": 200,
+          "output_tokens": 2
+        }
+      ]
+    ],
+    "tolerance": 1e-08,
+    "raises": "ValueError"
+  },
+  {
+    "name": "empty",
+    "args": [
+      []
+    ],
+    "tolerance": 1e-08,
+    "raises": "ValueError"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "name": "budgets",
+    "args": [
+      [
+        4,
+        3,
+        5,
+        1
+      ],
+      7,
+      2
+    ],
+    "tolerance": 1e-08,
+    "expected": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ]
+    ]
+  },
+  {
+    "name": "item_limit",
+    "args": [
+      [
+        1,
+        1,
+        1
+      ],
+      10,
+      2
+    ],
+    "tolerance": 1e-08,
+    "expected": [
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ]
+    ]
+  },
+  {
+    "name": "oversized",
+    "args": [
+      [
+        8
+      ],
+      7,
+      2
+    ],
+    "tolerance": 1e-08,
+    "raises": "ValueError"
+  },
+  {
+    "name": "empty",
+    "args": [
+      [],
+      7,
+      2
+    ],
+    "tolerance": 1e-08,
+    "expected": []
+  },
+  {
+    "name": "zero_length",
+    "args": [
+      [
+        0
+      ],
+      7,
+      2
+    ],
+    "tolerance": 1e-08,
+    "raises": "ValueError"
+  }
+]

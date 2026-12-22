@@ -1,0 +1,78 @@
+[
+  {
+    "name": "lru",
+    "args": [
+      [
+        "a",
+        "b",
+        "a",
+        "c",
+        "a"
+      ],
+      2
+    ],
+    "tolerance": 1e-08,
+    "expected": {
+      "hits": 2,
+      "misses": 3,
+      "hit_rate": 0.4
+    }
+  },
+  {
+    "name": "eviction",
+    "args": [
+      [
+        "a",
+        "b",
+        "a",
+        "c",
+        "b"
+      ],
+      2
+    ],
+    "tolerance": 1e-08,
+    "expected": {
+      "hits": 1,
+      "misses": 4,
+      "hit_rate": 0.2
+    }
+  },
+  {
+    "name": "disabled",
+    "args": [
+      [
+        "a",
+        "a"
+      ],
+      0
+    ],
+    "tolerance": 1e-08,
+    "expected": {
+      "hits": 0,
+      "misses": 2,
+      "hit_rate": 0
+    }
+  },
+  {
+    "name": "empty",
+    "args": [
+      [],
+      2
+    ],
+    "tolerance": 1e-08,
+    "expected": {
+      "hits": 0,
+      "misses": 0,
+      "hit_rate": 0
+    }
+  },
+  {
+    "name": "negative_capacity",
+    "args": [
+      [],
+      -1
+    ],
+    "tolerance": 1e-08,
+    "raises": "ValueError"
+  }
+]

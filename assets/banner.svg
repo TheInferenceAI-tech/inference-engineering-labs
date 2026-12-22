@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+<title id="title">InferenceAI — Inference Engineering Labs</title><desc id="desc">Lecture notes. Small experiments. Evidence you can inspect.. Understand. Build. Prove.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0a1831"/><stop offset="1" stop-color="#132c50"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#fff" stroke-opacity=".04"/></pattern></defs>
+<rect width="1280" height="320" rx="20" fill="url(#bg)"/><rect width="1280" height="320" rx="20" fill="url(#grid)"/>
+<rect x="48" y="38" width="46" height="46" rx="12" fill="#38bdf8"/><text x="57" y="70" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#071322">iA</text>
+<text x="110" y="59" font-family="Arial,sans-serif" font-size="20" fill="#f1f5f9" font-weight="700">InferenceAI</text><text x="110" y="80" font-family="Arial,sans-serif" font-size="12" letter-spacing="3" fill="#cbd5e1">OPEN LEARNING</text>
+<text x="48" y="151" font-family="Arial,sans-serif" font-size="48" font-weight="700" fill="#f8fafc">Inference Engineering Labs</text>
+<text x="50" y="190" font-family="Arial,sans-serif" font-size="21" fill="#cbd5e1">Lecture notes. Small experiments. Evidence you can inspect.</text>
+<path d="M50 246H860" stroke="#4b6383" stroke-width="2"/><g fill="#38bdf8"><circle cx="50" cy="246" r="5"/><circle cx="380" cy="246" r="5"/><circle cx="710" cy="246" r="5"/></g>
+<g font-family="Arial,sans-serif" font-size="14" letter-spacing="2" fill="#e2e8f0"><text x="50" y="279">01 UNDERSTAND</text><text x="380" y="279">02 BUILD</text><text x="710" y="279">03 PROVE</text></g>
+<g transform="translate(1030 218)" stroke="#38bdf8" stroke-width="2" fill="none" opacity=".8"><path d="M0 40L42 0L84 40L126 0"/><path d="M0 64L42 24L84 64L126 24" opacity=".5"/><circle cx="126" cy="0" r="5" fill="#38bdf8"/></g>
+</svg>

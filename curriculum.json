@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "repository": "inference-engineering-labs",
+  "edition": "0.1.0",
+  "python": ">=3.11",
+  "lessons": [
+    {
+      "id": "01",
+      "title": "Account for the KV cache",
+      "function": "kv_cache_bytes",
+      "lecture": "lessons/01-kv-cache-bytes.md",
+      "exercise": "exercises/01_kv_cache_bytes.py",
+      "cases": "cases/01_kv_cache_bytes.json"
+    },
+    {
+      "id": "02",
+      "title": "Measure the user-visible request",
+      "function": "latency_summary",
+      "lecture": "lessons/02-latency-summary.md",
+      "exercise": "exercises/02_latency_summary.py",
+      "cases": "cases/02_latency_summary.json"
+    },
+    {
+      "id": "03",
+      "title": "Batch by work as well as request count",
+      "function": "pack_batches",
+      "lecture": "lessons/03-pack-batches.md",
+      "exercise": "exercises/03_pack_batches.py",
+      "cases": "cases/03_pack_batches.json"
+    },
+    {
+      "id": "04",
+      "title": "Quantization with an explicit error budget",
+      "function": "symmetric_int8",
+      "lecture": "lessons/04-symmetric-int8.md",
+      "exercise": "exercises/04_symmetric_int8.py",
+      "cases": "cases/04_symmetric_int8.json"
+    },
+    {
+      "id": "05",
+      "title": "Cache policy is part of system behavior",
+      "function": "cache_hit_rate",
+      "lecture": "lessons/05-cache-hit-rate.md",
+      "exercise": "exercises/05_cache_hit_rate.py",
+      "cases": "cases/05_cache_hit_rate.json"
+    }
+  ]
+}

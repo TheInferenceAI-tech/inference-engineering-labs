@@ -1,0 +1,79 @@
+[
+  {
+    "name": "symmetric",
+    "args": [
+      [
+        -2,
+        0,
+        2
+      ]
+    ],
+    "tolerance": 1e-08,
+    "expected": {
+      "scale": 0.015748031496062992,
+      "quantized": [
+        -127,
+        0,
+        127
+      ],
+      "dequantized": [
+        -2,
+        0,
+        2
+      ]
+    }
+  },
+  {
+    "name": "zero",
+    "args": [
+      [
+        0,
+        0
+      ]
+    ],
+    "tolerance": 1e-08,
+    "expected": {
+      "scale": 1,
+      "quantized": [
+        0,
+        0
+      ],
+      "dequantized": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "name": "rounding",
+    "args": [
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "tolerance": 1e-08,
+    "expected": {
+      "scale": 0.015748031496062992,
+      "quantized": [
+        0,
+        64,
+        127
+      ],
+      "dequantized": [
+        0,
+        1.0078740157480315,
+        2
+      ]
+    }
+  },
+  {
+    "name": "empty",
+    "args": [
+      []
+    ],
+    "tolerance": 1e-08,
+    "raises": "ValueError"
+  }
+]

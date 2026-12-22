@@ -1,0 +1,15 @@
+name: Learning improvement
+description: Propose a focused explanation, exercise or accessibility improvement.
+body:
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What should the learner be able to do?
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Proposed scope, prerequisites and verification
+    validations:
+      required: true

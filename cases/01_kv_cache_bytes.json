@@ -1,0 +1,67 @@
+[
+  {
+    "name": "small",
+    "args": [
+      2,
+      2,
+      4,
+      8,
+      1,
+      2
+    ],
+    "tolerance": 1e-08,
+    "expected": 512
+  },
+  {
+    "name": "one_gib",
+    "args": [
+      32,
+      8,
+      128,
+      2048,
+      4,
+      2
+    ],
+    "tolerance": 1e-08,
+    "expected": 1073741824
+  },
+  {
+    "name": "no_tokens",
+    "args": [
+      32,
+      8,
+      128,
+      0,
+      1,
+      2
+    ],
+    "tolerance": 1e-08,
+    "expected": 0
+  },
+  {
+    "name": "bad_heads",
+    "args": [
+      32,
+      0,
+      128,
+      2,
+      1,
+      2
+    ],
+    "tolerance": 1e-08,
+    "raises": "ValueError"
+  },
+  {
+    "name": "fractional_bytes",
+    "args": [
+      32,
+      8,
+      128,
+      2,
+      1,
+      0.5
+    ],
+    "tolerance": 1e-08,
+    "raises": "ValueError"
+  }
+]

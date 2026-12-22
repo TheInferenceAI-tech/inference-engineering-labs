@@ -1,0 +1,21 @@
+name: Lesson correction or bug
+description: Report a reproducible problem in an explanation, exercise or checker.
+title: "[Learning]: "
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Lesson, exercise and commit
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Expected and observed behavior
+      description: Include a small synthetic example and Python version. Do not include private data.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Reproduction and sources
