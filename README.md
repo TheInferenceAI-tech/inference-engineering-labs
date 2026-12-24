@@ -26,6 +26,9 @@ No dependency installation or account is required. `--solutions` should print 5 
 
 ## Curriculum
 
+![Learning path: cache memory, then measure latency, then batch & quantize](assets/learning-path.svg)
+
+
 Each unit follows **understand → implement → test → explain**. Read in order or choose a unit whose prerequisites you can already demonstrate.
 
 | Unit | Lecture and worked example | Exercise | Test contract |
@@ -35,6 +38,13 @@ Each unit follows **understand → implement → test → explain**. Read in ord
 | 03 | [Batch by work as well as request count](lessons/03-pack-batches.md) | [Implement](exercises/03_pack_batches.py) | [Cases](cases/03_pack_batches.json) |
 | 04 | [Quantization with an explicit error budget](lessons/04-symmetric-int8.md) | [Implement](exercises/04_symmetric_int8.py) | [Cases](cases/04_symmetric_int8.json) |
 | 05 | [Cache policy is part of system behavior](lessons/05-cache-hit-rate.md) | [Implement](exercises/05_cache_hit_rate.py) | [Cases](cases/05_cache_hit_rate.json) |
+
+## Explore these ideas on InferenceAI
+
+These related pages extend the local material; the website exercises can have different inputs and test contracts.
+
+- [Read KV cache fundamentals](https://theinferenceai.tech/blog/kv-cache-fundamentals)
+- [Explore the Inference Field Guide](https://theinferenceai.tech/learn/inference-handbook)
 
 ## How to practice
 
